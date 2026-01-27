@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-w
+    idth, initial-scale=1.0">
+    <title>Zuhair Tahir | Nanotechnology Engineering</title>
+    <meta name="description" content="Portfolio of Zuhair Tahir, Nanotechnology Engineering student at the University of Waterloo. PCB design, SolidWorks, Python, and data-driven tools.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav-shell" aria-label="Primary">
+        <div class="container nav-flex">
+            <a href="#top" class="logo-group">
+                <img src="UW.png" alt="University of Waterloo logo" class="uw-logo-main">
+                <div class="uni-meta">
+                    <span class="uni-name">Zuhair Tahir</span>
+                    <span class="uni-dept">Nanotechnology Engineering</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#skills">Skills</a>
+                <a href="#experience">Teams</a>
+                <a href="#hardware">Hardware</a>
+                <a href="#software">Software</a>
+                <a href="mailto:zuhairtahir07@gmail.com" class="cta-nav">Email</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO (TEXT ONLY) -->
+    <header id="top" class="hero-shell">
+        <div class="container hero hero--single">
+            <div class="hero-text">
+                <p class="hero-tagline">Nanotechnology Engineering · University of Waterloo</p>
+                <h1 class="main-name">Zuhair Tahir</h1>
+                <p class="summary">
+                    I design PCBs, mechanical parts, and Python tools that take noisy hardware data and turn it into decisions engineers can act on.
+                </p>
+                <div class="hero-actions">
+                    <a href="#experience" class="btn-primary">View projects</a>
+                    <a href="mailto:zuhairtahir07@gmail.com" class="btn-ghost">Email me</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SKILLS -->
+        <section id="skills" class="container section">
+            <h2 class="section-title"><span>01</span> Skills</h2>
+            <div class="skills-row">
+                <article class="skill-group">
+                    <h3>Hardware & Design</h3>
+                    <ul class="skill-list">
+                        <li>SolidWorks (assemblies, parametric design)</li>
+                        <li>Altium (schematic, PCB layout)</li>
+                        <li>3D printing (FDM, Cura)</li>
+                        <li>Circuit prototyping & soldering</li>
+                        <li>Power electronics (DC-DC buck converters)</li>
+                    </ul>
+                </article>
+                <article class="skill-group">
+                    <h3>Software & Data</h3>
+                    <ul class="skill-list">
+                        <li>Python (NumPy, SciPy, Matplotlib)</li>
+                        <li>Streamlit dashboards</li>
+                        <li>Computer vision (Roboflow)</li>
+                        <li>Arduino, MATLAB</li>
+                        <li>GitHub, VS Code</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE / TEAMS -->
+        <section id="experience" class="container section">
+            <h2 class="section-title"><span>02</span> Engineering teams</h2>
+
+            <article class="horizontal-card">
+                <div class="horizontal-text">
+                    <div class="tag">Electrical · PCB Design</div>
+                    <h3>UW Baja SAE</h3>
+                    <p>
+                        Designing a custom PCB in Altium for data acquisition and power distribution on a Baja off-road vehicle. Focusing on DC-DC buck converters, vibration-resistant routing, and clear harness paths for serviceability.
+                    </p>
+                </div>
+                <div class="horizontal-media">
+                    <div class="media-main">
+                        <img src="baja_drawing.jpg" alt="PCB schematic and layout for UW Baja">
+                    </div>
+                    <div class="media-thumbs">
+                        <img src="baja_green_pcb.jpg" alt="Fabricated PCB board for UW Baja">
+                        <img src="baja_car.jpg" alt="UW Baja car in the workshop">
+                    </div>
+                </div>
+            </article>
+
+            <article class="horizontal-card">
+                <div class="horizontal-text">
+                    <div class="tag">Mechanical · Biomechatronics</div>
+                    <h3>UW Biomechatronics Design Team</h3>
+                    <p>
+                        Contributing to a lower-body exoskeleton, refining leg and thigh supports in SolidWorks. Working on neoprene and aluminum interfaces, buckles, and webbing to balance user comfort with structural performance.
+                    </p>
+                </div>
+                <div class="horizontal-media single">
+                    <div class="media-main">
+                        <img src="exoskeleton.jpg" alt="Lower-body exoskeleton CAD assembly">
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- HARDWARE -->
+        <section id="hardware" class="container section">
+            <h2 class="section-title"><span>03</span> Hardware projects</h2>
+            <div class="cards-grid">
+                <article class="project-card">
+                    <div class="card-img">
+                        <img src="dc_motor.jpg" alt="Hand-built DC motor prototype">
+                    </div>
+                    <div class="card-body">
+                        <div class="tag">Electromechanics</div>
+                        <h3>Hand-Wound DC Motor</h3>
+                        <p>
+                            Built a DC motor from raw materials to study voltage–torque behavior, including custom coil winding, commutator design, and bench testing under different supply conditions.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-img">
+                        <img src="smart_sensor.jpg" alt="Smart focus timer prototype with sensors">
+                    </div>
+                    <div class="card-body">
+                        <div class="tag">Mechatronics</div>
+                        <h3>Smart Study Focus Timer</h3>
+                        <p>
+                            Touchless focus timer using IR sensing and Arduino control. CAD enclosure with internal mounting and cable routing to protect electronics and reduce strain.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-img">
+                        <img src="teng.jpg" alt="Wind-powered triboelectric nanogenerator prototype">
+                    </div>
+                    <div class="card-body">
+                        <div class="tag">Nanogenerators</div>
+                        <h3>Wind-Powered TENG</h3>
+                        <p>
+                            Vertical-axis triboelectric nanogenerator using PTFE and aluminum interfaces. Measured peak output of 1.37 V under controlled airflow to characterize energy-harvesting behavior.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SOFTWARE -->
+        <section id="software" class="container section">
+            <h2 class="section-title"><span>04</span> Software projects</h2>
+            <div class="cards-grid">
+                <a href="https://devpost.com/software/ecoheroz" target="_blank" rel="noopener noreferrer" class="project-card project-link">
+                    <div class="card-img">
+                        <img src="ecoheroz_ui.jpg" alt="EcoHeroz waste classification app interface">
+                    </div>
+                    <div class="card-body">
+                        <div class="tag">Computer vision</div>
+                        <h3>EcoHeroz</h3>
+                        <p>
+                            Web app that uses a Roboflow-trained model to classify waste items and recommend correct disposal streams in real time.
+                        </p>
+                    </div>
+                </a>
+
+                <a href="https://devpost.com/software/luna-n3cyba" target="_blank" rel="noopener noreferrer" class="project-card project-link">
+                    <div class="card-img">
+                        <img src="luna_ui.jpg" alt="Luna chatbot user interface">
+                    </div>
+                    <div class="card-body">
+                        <div class="tag">Conversational AI</div>
+                        <h3>Luna Support Bot</h3>
+                        <p>
+                            Python chatbot that maps regex-based intents and sentiment scores to supportive responses for mental health scenarios.
+                        </p>
+                    </div>
+                </a>
+
+                <a href="https://distribution-fitting-app-derwim2nhiy6hqyxccqg4p.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-card project-link">
+                    <div class="card-body no-image">
+                        <div class="tag">Data analysis</div>
+                        <h3>Distribution Fitting App</h3>
+                        <p>
+                            Streamlit tool that fits Normal, Weibull, and Poisson distributions to CSV datasets, overlaying PDFs on histograms for quick exploratory analysis.
+                        </p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p><a href="mailto:zuhairtahir07@gmail.com">zuhairtahir07@gmail.com</a> · Waterloo, ON</p>
+    </footer>
+
+</body>
+</html>
+
+
